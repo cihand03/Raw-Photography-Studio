@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a photography session at RAW. Photography Studio.">
+  <title>Book a Photography Session</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">RAW<span>.</span></a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="nav-link">Portfolio</a></li>
+          <li><a href="details.html" class="nav-link">Package Details</a></li>
+          <li><a href="booking.html" class="nav-link active">Book a Session</a></li>
+          <li><a href="archive.html" class="nav-link">Portfolio Archive</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-kicker">Booking</span>
+        <h1 class="page-banner-title">Book a Photography Session</h1>
+        <p class="page-banner-subtitle">
+          Fill out your session details below. Changing the category or package updates the summary on the right.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="demo-notice" role="note">
+          <strong>Booking Note</strong>
+          Submitting this form displays a booking summary on this page for preview purposes.
+        </div>
+
+        <div class="booking-layout">
+          <div id="booking-form-wrapper" class="booking-form-card">
+            <div id="form-error-banner" class="form-error-banner hidden" role="alert">
+              Please fix the highlighted fields below before submitting.
+            </div>
+
+            <form id="booking-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group full-width">
+                  <label for="full-name" class="form-label">Full Name <span class="required-mark">*</span></label>
+                  <input type="text" id="full-name" name="fullName" class="form-control" placeholder="e.g., Alex Morgan" required>
+                  <span id="error-full-name" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">Email Address <span class="required-mark">*</span></label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="name@example.com" required>
+                  <span id="error-email" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone" class="form-label">Phone Number <span class="required-mark">*</span></label>
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="+1 212 555 0194" required>
+                  <span id="error-phone" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="photography-type" class="form-label">Photography Type <span class="required-mark">*</span></label>
+                  <select id="photography-type" name="photographyType" class="form-control" required>
+                    <option value="">Select photography type...</option>
+                    <option value="portrait">Portrait Photography</option>
+                    <option value="wedding">Wedding Photography</option>
+                    <option value="fashion">Fashion Photography</option>
+                    <option value="commercial">Commercial Photography</option>
+                    <option value="event">Event Photography</option>
+                    <option value="product">Product Photography</option>
+                  </select>
+                  <span id="error-photography-type" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="package-level" class="form-label">Selected Package <span class="required-mark">*</span></label>
+                  <select id="package-level" name="packageLevel" class="form-control" required>
+                    <option value="">Select package...</option>
+                    <option value="basic">Basic Package</option>
+                    <option value="standard">Standard Package</option>
+                    <option value="premium">Premium Package</option>
+                  </select>
+                  <span id="error-package-level" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="preferred-date" class="form-label">Preferred Date <span class="required-mark">*</span></label>
+                  <input type="date" id="preferred-date" name="preferredDate" class="form-control" required>
+                  <span id="error-preferred-date" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="preferred-time" class="form-label">Preferred Time <span class="required-mark">*</span></label>
+                  <select id="preferred-time" name="preferredTime" class="form-control" required>
+                    <option value="">Select time slot...</option>
+                    <option value="09:00 AM">09:00 AM</option>
+                    <option value="11:00 AM">11:00 AM</option>
+                    <option value="01:30 PM">01:30 PM</option>
+                    <option value="03:30 PM">03:30 PM</option>
+                    <option value="05:30 PM">05:30 PM</option>
+                  </select>
+                  <span id="error-preferred-time" class="error-message"></span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="participants" class="form-label">Number of Participants <span class="required-mark">*</span></label>
+                  <input type="number" id="participants" name="participants" class="form-control" min="1" max="50" value="1" required>
+                  <span id="error-participants" class="error-message"></span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="notes" class="form-label">Additional Notes</label>
+                  <textarea id="notes" name="notes" class="form-control" placeholder="Outfit notes, location requests, or extra details..."></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                  <div class="checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms" class="checkbox-label">
+                      I agree to the studio session terms and booking details. <span class="required-mark">*</span>
+                    </label>
+                  </div>
+                  <span id="error-terms" class="error-message"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Submit Booking</button>
+            </form>
+          </div>
+
+          <div id="booking-confirmation" class="confirmation-card hidden" role="status" aria-live="polite">
+            <span class="confirmation-tag">Booking Confirmed</span>
+            <h2 class="confirmation-title">Session Request Received</h2>
+            <p class="confirmation-text">
+              Your session request summary is shown below.
+            </p>
+
+            <div class="confirmation-grid">
+              <div>
+                <div class="confirmation-item-label">Customer Name</div>
+                <div id="confirm-name" class="confirmation-item-value"></div>
+              </div>
+              <div>
+                <div class="confirmation-item-label">Photography Type</div>
+                <div id="confirm-type" class="confirmation-item-value"></div>
+              </div>
+              <div>
+                <div class="confirmation-item-label">Selected Package</div>
+                <div id="confirm-package" class="confirmation-item-value"></div>
+              </div>
+              <div>
+                <div class="confirmation-item-label">Appointment Date</div>
+                <div id="confirm-date" class="confirmation-item-value"></div>
+              </div>
+              <div>
+                <div class="confirmation-item-label">Appointment Time</div>
+                <div id="confirm-time" class="confirmation-item-value"></div>
+              </div>
+              <div>
+                <div class="confirmation-item-label">Total Package Price</div>
+                <div id="confirm-price" class="confirmation-item-value lime"></div>
+              </div>
+            </div>
+
+            <button type="button" id="book-another-btn" class="btn btn-primary">Book Another Session</button>
+          </div>
+
+          <aside class="booking-summary-card" aria-label="Booking summary">
+            <h2 class="summary-title">Booking Summary</h2>
+            <p class="summary-subtitle">Updates automatically when you select a category and package.</p>
+
+            <div class="summary-list">
+              <div class="summary-row">
+                <span class="summary-key">Photography Type</span>
+                <span id="summary-type" class="summary-val">Not selected</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Selected Package</span>
+                <span id="summary-package" class="summary-val">Not selected</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Session Duration</span>
+                <span id="summary-duration" class="summary-val">-</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Edited Photos</span>
+                <span id="summary-photos" class="summary-val">-</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-key">Delivery Time</span>
+                <span id="summary-delivery" class="summary-val">-</span>
+              </div>
+            </div>
+
+            <div class="summary-total">
+              <span>Package Price</span>
+              <span id="summary-price" class="summary-total-price">$0</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">RAW<span>.</span> Photography Studio</div>
+          <p class="footer-text">
+            Portrait, wedding, fashion, commercial, event, and product photography sessions.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Studio Contact</h3>
+          <ul class="footer-list">
+            <li>42 Mercer Street, Studio 3B, New York, NY</li>
+            <li>Phone: +1 (212) 555-0194</li>
+            <li>Email: contact@rawstudio.com</li>
+            <li>Hours: Tue – Sun, 09:00 – 19:00</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Portfolio</a></li>
+            <li><a href="details.html">Package Details</a></li>
+            <li><a href="booking.html">Book a Session</a></li>
+            <li><a href="archive.html">Portfolio Archive</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 RAW. Photography Studio. All rights reserved.</p>
+        <p>Internet Programming Project</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

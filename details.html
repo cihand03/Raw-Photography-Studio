@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photography category details and session packages at RAW. Photography Studio.">
+  <title>Photography Package Details</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">RAW<span>.</span></a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="nav-link">Portfolio</a></li>
+          <li><a href="details.html" class="nav-link active">Package Details</a></li>
+          <li><a href="booking.html" class="nav-link">Book a Session</a></li>
+          <li><a href="archive.html" class="nav-link">Portfolio Archive</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-page">
+    <section class="section section-light">
+      <div class="container">
+        <div class="detail-hero">
+          <div>
+            <span class="section-kicker">Category Details</span>
+            <h1 id="detail-title" class="section-title">Portrait Photography</h1>
+            <p id="detail-description" class="section-subtitle">
+              Portrait sessions for individuals and creatives using studio lighting or natural window light with guided posing.
+            </p>
+
+            <div class="detail-style-box">
+              <div class="detail-style-label">Photography Style</div>
+              <p id="detail-style" class="detail-style-text">Studio Lighting &amp; Natural Light</p>
+            </div>
+
+            <div class="detail-actions">
+              <a href="index.html" class="btn btn-outline-dark">Back to Portfolio</a>
+              <a href="archive.html" class="btn btn-dark">View Portfolio Archive</a>
+            </div>
+          </div>
+
+          <div>
+            <img id="detail-main-image" src="images/portrait-main.jpg" alt="Studio portrait in a dark blazer" class="detail-main-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Sample Shots</span>
+          <h2 class="section-title">Example Portfolio Photographs</h2>
+          <p class="section-subtitle">
+            Sample photos showing lighting and framing for this category.
+          </p>
+          <div class="accent-line"></div>
+        </header>
+
+        <div id="detail-gallery" class="detail-gallery-grid">
+          <article class="detail-gallery-card">
+            <div>
+              <img id="gallery-img-1" class="detail-gallery-image" src="images/portrait-main.jpg" alt="Studio portrait with soft lighting">
+            </div>
+            <p id="gallery-cap-1" class="detail-gallery-text">Studio Portrait</p>
+          </article>
+
+          <article class="detail-gallery-card">
+            <div>
+              <img id="gallery-img-2" class="detail-gallery-image" src="images/portrait-gallery.jpg" alt="Portrait in a concrete loft">
+            </div>
+            <p id="gallery-cap-2" class="detail-gallery-text">Loft Session</p>
+          </article>
+
+          <article class="detail-gallery-card">
+            <div>
+              <img id="gallery-img-3" class="detail-gallery-image" src="images/hero-studio.jpg" alt="Camera and studio light setup">
+            </div>
+            <p id="gallery-cap-3" class="detail-gallery-text">Studio Setup</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Packages</span>
+          <h2 class="section-title">Available Packages</h2>
+          <p class="section-subtitle">
+            Select a package to continue to the booking form with your choice preselected.
+          </p>
+        </header>
+
+        <div id="packages-grid" class="packages-grid">
+          <article class="package-card">
+            <h3 class="package-name">Basic Package</h3>
+            <p id="basic-desc" class="package-description">Short session for clean headshots and profile photos.</p>
+            <div id="basic-price" class="package-price">$79</div>
+            <div class="package-specs">
+              <div class="package-spec-row"><span class="spec-label">Session Duration</span><span id="basic-duration" class="spec-value">30 Minutes</span></div>
+              <div class="package-spec-row"><span class="spec-label">Edited Photos</span><span id="basic-photos" class="spec-value">10 Edited Photos</span></div>
+              <div class="package-spec-row"><span class="spec-label">Delivery Time</span><span id="basic-delivery" class="spec-value">5 Business Days</span></div>
+              <div class="package-spec-row"><span class="spec-label">Retouching</span><span id="basic-retouch" class="spec-value">Not Included</span></div>
+            </div>
+            <ul class="package-services">
+              <li id="basic-item-1">30-minute studio shoot</li>
+              <li id="basic-item-2">10 edited digital photos</li>
+              <li id="basic-item-3">1 backdrop and 1 outfit</li>
+              <li id="basic-item-4">Online gallery link</li>
+            </ul>
+            <a id="basic-book-btn" class="btn btn-dark btn-full" href="booking.html?type=portrait&package=basic">Book This Package</a>
+          </article>
+
+          <article class="package-card popular">
+                  <span class="popular-badge">Popular Choice</span>
+            <h3 class="package-name">Standard Package</h3>
+            <p id="standard-desc" class="package-description">Balanced session for personal branding and portraits.</p>
+            <div id="standard-price" class="package-price">$149</div>
+            <div class="package-specs">
+              <div class="package-spec-row"><span class="spec-label">Session Duration</span><span id="standard-duration" class="spec-value">60 Minutes</span></div>
+              <div class="package-spec-row"><span class="spec-label">Edited Photos</span><span id="standard-photos" class="spec-value">25 Edited Photos</span></div>
+              <div class="package-spec-row"><span class="spec-label">Delivery Time</span><span id="standard-delivery" class="spec-value">3 Business Days</span></div>
+              <div class="package-spec-row"><span class="spec-label">Retouching</span><span id="standard-retouch" class="spec-value">Selective</span></div>
+            </div>
+            <ul class="package-services">
+              <li id="standard-item-1">60-minute session with lighting setups</li>
+              <li id="standard-item-2">25 edited photos</li>
+              <li id="standard-item-3">2 outfits and 2 backdrops</li>
+              <li id="standard-item-4">Color and B&amp;W photos</li>
+            </ul>
+            <a id="standard-book-btn" class="btn btn-primary btn-full" href="booking.html?type=portrait&package=standard">Book This Package</a>
+          </article>
+
+          <article class="package-card">
+            <h3 class="package-name">Premium Package</h3>
+            <p id="premium-desc" class="package-description">Extended session with multiple setups and fast delivery.</p>
+            <div id="premium-price" class="package-price">$249</div>
+            <div class="package-specs">
+              <div class="package-spec-row"><span class="spec-label">Session Duration</span><span id="premium-duration" class="spec-value">120 Minutes</span></div>
+              <div class="package-spec-row"><span class="spec-label">Edited Photos</span><span id="premium-photos" class="spec-value">50 Edited Photos</span></div>
+              <div class="package-spec-row"><span class="spec-label">Delivery Time</span><span id="premium-delivery" class="spec-value">48 Hours</span></div>
+              <div class="package-spec-row"><span class="spec-label">Retouching</span><span id="premium-retouch" class="spec-value">Full Retouching</span></div>
+            </div>
+            <ul class="package-services">
+              <li id="premium-item-1">120-minute session</li>
+              <li id="premium-item-2">50 retouched high-res photos</li>
+              <li id="premium-item-3">Up to 4 outfits</li>
+              <li id="premium-item-4">48-hour delivery</li>
+            </ul>
+            <a id="premium-book-btn" class="btn btn-dark btn-full" href="booking.html?type=portrait&package=premium">Book This Package</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">RAW<span>.</span> Photography Studio</div>
+          <p class="footer-text">
+            Portrait, wedding, fashion, commercial, event, and product photography sessions.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Studio Contact</h3>
+          <ul class="footer-list">
+            <li>42 Mercer Street, Studio 3B, New York, NY</li>
+            <li>Phone: +1 (212) 555-0194</li>
+            <li>Email: contact@rawstudio.com</li>
+            <li>Hours: Tue – Sun, 09:00 – 19:00</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Portfolio</a></li>
+            <li><a href="details.html">Package Details</a></li>
+            <li><a href="booking.html">Book a Session</a></li>
+            <li><a href="archive.html">Portfolio Archive</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 RAW. Photography Studio. All rights reserved.</p>
+        <p>Internet Programming Project</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
